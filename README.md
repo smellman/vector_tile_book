@@ -26,6 +26,8 @@
 - [Node.js](https://nodejs.org/) 22.12以降の22系、または24以降
 - [pnpm](https://pnpm.io/ja/installation)(バージョンは`package.json`の`packageManager`を参照)
 
+[asdf](https://asdf-vm.com/)を使っている場合は、`asdf install`で`.tool-versions`に記載したバージョンをインストールできます。
+
 ### セットアップ
 
 ```sh
