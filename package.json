@@ -7,14 +7,18 @@
     "build": "honkit build",
     "serve": "honkit serve",
     "lint": "markdownlint-cli2 --config .markdownlint-cli2.jsonc '**/*.md' '#node_modules' '#_book'",
-    "prebuild": "npm run lint"
+    "prebuild": "pnpm run lint"
   },
   "keywords": [],
   "author": "Taro Matsuzawa <btm@tech.email.ne.jp> (https://smellman.hatenablog.com/)",
   "license": "ISC",
   "devDependencies": {
-    "honkit": "^6.0.2",
-    "markdownlint-cli2": "^0.17.1",
-    "send": "^1.1.0"
-  }
+    "honkit": "^8.1.0",
+    "markdownlint-cli2": "^0.24.2"
+  },
+  "private": true,
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "packageManager": "pnpm@12.21.0"
 }
