@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/DavidAnson/markdownlint/main/schema/markdownlint-config-schema.json",
   "default": true,
   "config": {
-    "MD013": { "line_length": 800 }
-  } // 行の長さを800文字に制限
+    "MD013": { "line_length": 800 }, // 行の長さを800文字に制限
+    "MD060": false // 日本語を含む表は桁揃えが難しいため、表の列スタイルは検査しない
+  }
 }

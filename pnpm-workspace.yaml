@@ -1,0 +1,7 @@
+# 上流の依存がまだ修正版を取り込んでいない脆弱性への対応。
+# honkit / markdownlint-cli2 の更新時に、不要になったものは削除する。
+overrides:
+  # GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff (honkit > cheerio)
+  css-what@<8.1.0: ^8.1.0
+  # GHSA-238p-pmpm-9mq7 (markdownlint-cli2 > micromark-extension-math)
+  katex@<0.18.2: ^0.18.2
